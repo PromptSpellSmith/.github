@@ -7,7 +7,7 @@
 
 # We debug sentences.
 
-Our GPT, Code Copilot, had [10,978,930 conversations](https://promptspellsmith.com/about#code-copilot). The people who got great answers weren't better programmers. They used more precise words. "Make it faster" got a lecture. "The list re-renders on every keystroke" got a fix.
+Our GPT, Code Copilot, had [10M+ conversations](https://promptspellsmith.com/about#code-copilot). The people who got great answers weren't better programmers. They used more precise words. "Make it faster" got a lecture. "The list re-renders on every keystroke" got a fix.
 
 So we treat prompts like code. They have versions and tests. They have bugs, and when two agents make the same mistake, the bug is in our sentence.
 
