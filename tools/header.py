@@ -26,8 +26,8 @@ CHANGES = [
     ("the trees look fake", "spread them evenly, but [not like an orchard]"),
     ("use lots of nice animation", "only the front moves. [the far end stays put]"),
 ]
-W, H, LEFT = 880, 176, 58
-SIZE, BEFORE, AFTER = 30, 62, 124  # letter size, and the two baselines
+W, H, LEFT = 720, 152, 44
+SIZE, BEFORE, AFTER = 30, 48, 108  # letter size, and the two baselines
 HOLD, FADE = 4.2, 0.25  # seconds
 TOTAL = HOLD * len(CHANGES)
 
@@ -71,7 +71,7 @@ def draw(theme):
         a, x0 = bold.set(head, LEFT)
         b, x1 = bold.set(marked, x0)
         d, _ = bold.set(tail, x1)
-        minus, plus = mono.set("-", 18)[0], mono.set("+", 18)[0]
+        minus, plus = mono.set("-", 8)[0], mono.set("+", 8)[0]
         body.append(
             f'<g class="s s{i}">{mline(BEFORE, minus, c["minus"])}{line(BEFORE, said_letters, c["quiet"])}'
             f'<path class="k" d="M{LEFT - 2} {BEFORE - 9}H{said_end + 2:.0f}" stroke="{c["quiet"]}" stroke-width="2" pathLength="1"/>'

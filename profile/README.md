@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="880" alt="A diff. Removed: make the jump feel fair. Added: add 100 ms of coyote time at the ledge. The words coyote time are highlighted.">
+  <img src="header-light.svg" width="720" alt="A diff. Removed: make the jump feel fair. Added: add 100 ms of coyote time at the ledge. The words coyote time are highlighted.">
 </picture>
 
 # We debug sentences.
@@ -17,7 +17,8 @@ $ npx github:PromptSpellSmith/words the hit has no weight
 Hitstop  /HIT-stop/  Game design
 Freezing the action for a few frames when a hit lands, so it feels heavy.
 
-Say: Add 60 ms of hitstop when the hammer connects. Freeze both characters, keep the dust moving, then let the knockback go.
+Say: Add 60 ms of hitstop when the hammer connects. Freeze both characters, keep the
+dust moving, then let the knockback go.
 Not screen shake: Shake moves the camera. Hitstop holds time still.
 ```
 
