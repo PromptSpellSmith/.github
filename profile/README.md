@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="720" alt="A diff. Removed: make the jump feel fair. Added: add 100 ms of coyote time at the ledge. The words coyote time are highlighted.">
+  <img src="header-light.svg" width="720" alt="A diff. Removed: make the jump feel fair. Added: add 100 ms of coyote time at the ledge. The words coyote time are highlighted. Nobody stands beside the line that works.">
 </picture>
 
 # We debug sentences.
